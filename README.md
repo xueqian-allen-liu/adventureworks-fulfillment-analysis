@@ -3,7 +3,7 @@
 > **Business question:** How can AdventureWorks optimize its order fulfillment process to protect revenue, margins, and delivery reliability?
 
 Group final project for **Data Visualization (M.S. Business Analytics, Stony Brook University), Fall 2026**.
-Team: Jessica, Xueqian (Allen) Liu, Blaise, Hao Li.
+**Authors:** Jessica, Xueqian (Allen) Liu, Blaise, Hao Li.
 **My role:** production-bottleneck analysis and the Power BI dashboard.
 
 **Audience:** Operations Management & Supply Chain leadership
